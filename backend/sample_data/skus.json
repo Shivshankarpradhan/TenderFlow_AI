@@ -1,0 +1,20 @@
+[
+  {
+    "name": "CABL-33-300-XLPE-CU-ARM",
+    "voltage": 33,
+    "insulation": "XLPE",
+    "conductor": "Copper",
+    "section": 300,
+    "armoured": true,
+    "pricePerMeter": 1200
+  },
+  {
+    "name": "CABL-11-150-XLPE-AL",
+    "voltage": 11,
+    "insulation": "XLPE",
+    "conductor": "Aluminium",
+    "section": 150,
+    "armoured": false,
+    "pricePerMeter": 600
+  }
+]

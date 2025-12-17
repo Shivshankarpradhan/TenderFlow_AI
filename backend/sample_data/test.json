@@ -1,0 +1,4 @@
+[
+  { "code": "HT01", "name": "High Voltage Test", "price": 5000 },
+  { "code": "IR02", "name": "Insulation Resistance Test", "price": 3000 }
+]
